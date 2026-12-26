@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Mandalla Flores Rio Preto | Buquês, cestas e presentes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--v:#2b0b1c;--v2:#3d1228;--r:#e4457f;--p:#f6c6d6;--o:#e3b25b;--c:#fbf1ea;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+body{font:400 17px/1.55 'Hanken Grotesk',sans-serif;background:var(--v);color:var(--c);padding-bottom:84px}
+h1,h2,h3{font-family:'Yeseva One',serif;font-weight:400;line-height:1.05}
+.w{padding:64px var(--m);max-width:1180px;margin:0 auto}
+.btn{display:inline-block;background:var(--r);color:#fff;font-weight:700;text-decoration:none;padding:15px 24px;border-radius:6px}
+.btn.o{background:none;border:2px solid var(--o);color:var(--o)}
+.eyebrow{color:var(--o);letter-spacing:.14em;text-transform:uppercase;font-size:13px;font-weight:700;margin-bottom:14px}
+/* topo */
+.top{display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.top .foto{aspect-ratio:4/4.2;overflow:hidden}
+.top .foto img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--m) 56px;position:relative;overflow:hidden}
+.top h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px}
+.top h1 em{color:var(--r);font-style:normal}
+.top p{max-width:34ch;margin-bottom:26px;color:var(--p)}
+.nota{margin-top:22px;font-size:15px;color:var(--p)}.nota b{color:var(--o)}
+.top .bg{position:absolute;right:-90px;top:-60px;width:300px;opacity:.12;pointer-events:none}
+/* mandala */
+.man{background:var(--c);color:var(--v)}
+.man .eyebrow{color:var(--r)}
+.man h2{font-size:clamp(32px,8vw,54px);margin-bottom:10px}
+.man .sub{max-width:40ch;margin-bottom:24px}
+#mandala{width:100%;max-width:440px;margin:0 auto 10px;display:block;overflow:visible}
+#mandala .pet{cursor:pointer;fill:var(--p);stroke:var(--v);stroke-width:1.5;transition:fill .2s}
+#mandala .pet:hover,#mandala .pet.on{fill:var(--r)}
+#mandala text{font:700 14px 'Hanken Grotesk';fill:var(--v);pointer-events:none;text-anchor:middle}
+#mandala .pet.on+text{fill:#fff}
+#mandala .ct{font:400 13px 'Yeseva One';fill:var(--c)}
+#qual{text-align:center;font-weight:700;margin-bottom:34px;min-height:1.5em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;border-radius:4px;overflow:hidden;display:flex;flex-direction:column;min-width:0;border:3px solid transparent;transition:border-color .2s}
+.card.on{border-color:var(--r)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.card div{padding:14px;display:flex;flex-direction:column;gap:12px;flex:1;justify-content:space-between}
+.card h3{font-size:19px}
+.card a{font-size:15px;padding:11px 12px;text-align:center}
+/* de perto */
+.perto h2{font-size:clamp(32px,8vw,54px);margin-bottom:26px}
+.fx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fx img{width:100%;aspect-ratio:1;object-fit:cover}
+/* loja */
+.loja{background:var(--r);color:#fff}
+.loja .w{display:grid;gap:22px}
+.loja h2{font-size:clamp(32px,8vw,54px)}
+.big{font-family:'Yeseva One';font-size:clamp(70px,22vw,150px);line-height:.9;color:var(--v)}
+.loja .btn{background:var(--v);justify-self:start}
+/* passos */
+.pas ol{list-style:none;padding:0;display:grid;gap:26px;margin-top:26px}
+.pas li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start}
+.pas li b{font:400 54px/1 'Yeseva One';color:var(--o)}
+.pas h3{font-size:24px;margin-bottom:4px}
+.pas h2{font-size:clamp(32px,8vw,54px)}
+.end{background:var(--v2)}
+.end h2{font-size:clamp(30px,7vw,46px);margin-bottom:14px}
+.end p{margin-bottom:22px}
+footer{padding:22px var(--m);text-align:center;color:var(--p);font-size:14px}
+.fix{position:fixed;left:16px;right:16px;bottom:16px;text-align:center;box-shadow:0 8px 24px #0006;transform:translateY(170%);transition:transform .3s;z-index:9}
+.fix.v{transform:none}
+@media(min-width:860px){
+ .top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(100vh,820px);align-items:stretch}
+ .top .tx{order:1;padding:72px 56px;display:flex;flex-direction:column;justify-content:center}
+ .top .foto{order:2;aspect-ratio:auto}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .man .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:center}
+ .man .in .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fx{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .loja .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+ .fix{display:none}body{padding-bottom:0}
+ .pas ol{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style><link rel="stylesheet" href="kit.css"><style>.kx,.kx *{box-sizing:border-box}.kx{position:relative;font-family:"Hanken Grotesk", sans-serif;font-size:17px;line-height:1.55;text-align:left;width:100vw;margin:0 0 0 calc(50% - 50vw);max-width:none;grid-column:1/-1}html,body{overflow-x:clip}
+.kx-b{padding:clamp(68px,9vw,128px) clamp(20px,10.42vw,150px);margin:0}@media(min-width:1500px){.kx-b{padding-left:calc(50vw - 570px);padding-right:calc(50vw - 570px)}}
+.kx h2{font-family:"Yeseva One", serif;font-weight:400;font-style:normal;text-transform:none;font-size:clamp(32px,3.75vw,54px);line-height:1.1;margin:0 0 clamp(28px,4vw,52px);padding:0;color:inherit;text-align:left;text-wrap:balance;max-width:none;background:none;border:0}
+.kx p{margin:0;max-width:36em;color:inherit;font-size:inherit;opacity:1;text-align:left}.kx-e{background:rgb(43,11,28);color:rgb(255,255,255)}.kx-m{background:rgb(228,69,127);color:rgb(24,20,20)}.kx-q{background:rgb(43,11,28);color:rgb(251,241,234)}
+.kx-d{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(36px,4vw,60px) 32px}.kx figure{margin:0;padding:18px 0 0;border-top:1px solid currentColor;grid-column:span 2}.kx figure:first-child{grid-column:1/-1}.kx-3 figure{grid-column:span 3}.kx-2 figure{grid-column:1/-1}
+.kx blockquote{margin:0;padding:0;border:0;font-family:inherit;font-size:1.12em;line-height:1.45;color:inherit;font-style:normal;background:none}.kx figure:first-child blockquote{font-size:clamp(25px,3.1vw,44px);line-height:1.22;max-width:24em;text-wrap:balance}.kx figcaption{margin-top:14px;font-size:15px;font-weight:600;color:inherit}
+.kx-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}.kx form{background:#fff;color:rgb(24,20,20);padding:clamp(20px,3vw,40px);display:grid;gap:12px;margin:0;width:100%;max-width:none;border:0;border-radius:0;box-shadow:none}
+.kx fieldset{border:0;padding:0;margin:0;min-width:0}.kx legend,.kx .kx-l{font-weight:600;padding:0;font-size:16px;margin:0;display:block;min-height:0;color:inherit}.kx-o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 6px}
+.kx .kx-o label{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;margin:0;border:1px solid rgb(24,20,20);line-height:1.2;font-size:16px;color:rgb(24,20,20);background:#fff;font-weight:400}.kx .kx-o label:has(:checked){background:rgb(228,69,127);color:rgb(24,20,20);border-color:rgb(228,69,127)}.kx-o label:has(:focus-visible){outline:3px solid;outline-offset:2px}
+.kx input[type=text]{font-family:inherit;border:1px solid rgb(24,20,20);border-radius:0;padding:8px 12px;background:#fff;color:rgb(24,20,20);margin:0}.kx input::placeholder{color:rgb(105,98,98)}.kx [data-msg]{border-left:3px solid rgb(228,69,127);padding-left:14px;min-height:4.7em}
+.kx a.kx-a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;background:rgb(228,69,127);color:rgb(24,20,20);font-weight:600;text-decoration:none;border:0;border-radius:6px;width:100%;text-align:center}
+.kx-q{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(48px,7vw,110px);align-items:start}.kx details{border:0;border-bottom:1px solid currentColor;padding:0;margin:0;background:none}.kx summary{font-weight:600;font-size:1.1em;padding:14px 0;line-height:1.3;color:inherit}.kx details p{padding:0 36px 20px 0}
+.kx table{width:100%;border-collapse:collapse;font-size:inherit;color:inherit}.kx th,.kx td{text-align:left;font-weight:400;padding:12px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit}.kx td{text-align:right}.kx .kx-f{opacity:.72}
+@media(max-width:800px){.kx-m,.kx-q,.kx-d{grid-template-columns:minmax(0,1fr)}.kx figure,.kx figure:first-child{grid-column:1/-1}}</style></head><body>
+<header class="top">
+ <div class="foto"><img src="img/hero.jpg" alt="Rosas vermelhas e brancas em uma caneca" width="1400" height="1540"></div>
+ <div class="tx">
+  <svg class="bg" viewBox="-100 -100 200 200" aria-hidden="true"><g fill="#f6c6d6" id="bgp"></g></svg>
+  <p class="eyebrow">Floricultura · São José do Rio Preto</p>
+  <h1>Mandalla <em>Flores</em></h1>
+  <p>Buquês, buquês de noiva, cestas e presentes. Escolha o seu e peça pelo WhatsApp.</p>
+  <div><a class="btn" href="#presentes">Escolher um presente</a></div>
+  <p class="nota"><b>5,0</b> no Google · 96 avaliações</p>
+ </div>
+</header>
+
+<section class="man" id="presentes"><div class="w"><div class="in">
+ <div>
+  <p class="eyebrow">A mandala</p>
+  <h2>Que presente você procura?</h2>
+  <p class="sub">Toque em uma pétala e veja o presente logo abaixo.</p>
+  <svg id="mandala" viewBox="-170 -170 340 340" role="group" aria-label="Escolha o presente"></svg>
+  <p id="qual">Toque numa pétala</p>
+ </div>
+ <div class="grid" id="grid"></div>
+</div></div></section>
+
+<section class="perto"><div class="w">
+ <p class="eyebrow">De pertinho</p><h2>Cada detalhe do presente</h2>
+ <div class="fx">
+  <img src="img/rosas-perto.jpg" alt="Rosas vermelhas e brancas com mosquitinho" loading="lazy">
+  <img src="img/emoji-perto.jpg" alt="Cesta com almofada de emoji apaixonado e Pringles" loading="lazy">
+  <img src="img/laco.jpg" alt="Laço rosa em caixa de guloseimas" loading="lazy">
+  <img src="img/ursinho-perto.jpg" alt="Ursinho com coração em envelope vermelho" loading="lazy">
+ </div></div></section>
+
+<section class="loja"><div class="w">
+ <div><p class="big">5,0</p></div>
+ <div><h2>96 avaliações no Google</h2><p style="margin:12px 0 22px">Floricultura Mandalla Flores Rio Preto, com buquês, buquês de noiva, cestas e presentes.</p>
+ <a class="btn" href="WA0">Falar com a loja</a></div>
+</div></section>
+
+<section class="pas"><div class="w"><p class="eyebrow">Como pedir</p><h2>Três passos</h2>
+<ol><li><b>1</b><div><h3>Escolha</h3><p>Toque no presente que mais combina.</p></div></li>
+<li><b>2</b><div><h3>Chame no WhatsApp</h3><p>A mensagem já vai pronta, é só enviar.</p></div></li>
+<li><b>3</b><div><h3>Combine com a loja</h3><p>Valores e detalhes você acerta direto na conversa.</p></div></li></ol></div></section>
+
+<!--kx--><div class="kx"><div class="kx-b kx-e"><h2>Quem já veio conta</h2><div class="kx-d kx-3"><figure data-entra=sobe><blockquote>super atenciosos, atendimento pratico e rápido adorei e minha mãe tb amou o presente! super pensado nos detalhes e muito caprichoso</blockquote><figcaption>Emanuele A., no Google</figcaption></figure><figure><blockquote>Precisei comprar um buquê e uma cesta de última hora e eles foram super atenciosos e cordiais e atenciosos comigo, me atendendo mesmo depois do horário de funcionamento.</blockquote><figcaption>Luciene G., no Google</figcaption></figure><figure><blockquote>Muito rápidos (tanto na escolha do produto quanto na entrega). Após a entrega, imediatamente já me mandaram mensagem dizendo que tinha sido entregue. Essa empatia me deixou lisonjeado.</blockquote><figcaption>Vinícius C., no Google</figcaption></figure></div></div><div class="kx-b kx-m"><div><h2>Monte o seu pedido</h2><p>Marque o que você quer. A mensagem se escreve sozinha e você só envia.</p></div><form data-pedido="5517981199536" data-oi="Oi! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que você quer?</legend><div class="kx-o"><label><input type="checkbox" value="rosas na caneca" checked>Rosas na caneca</label><label><input type="checkbox" value="flores na caneca">Flores na caneca</label><label><input type="checkbox" value="cesta com emoji">Cesta com emoji</label><label><input type="checkbox" value="caixa de guloseimas">Caixa de guloseimas</label><label><input type="checkbox" value="envelope com ursinho">Envelope com ursinho</label><label><input type="checkbox" value="rosa com cartão">Rosa com cartão</label></div></fieldset><label class="kx-l" for="kxd">Algum detalhe? (opcional)</label><input id="kxd" type="text" maxlength="160" placeholder="Para presente, no sábado" autocomplete="off"><p class="kx-l">Sua mensagem</p><p data-msg aria-live="polite">Oi! Vim pelo site e quero fazer um pedido.</p><a class="kx-a" data-btn data-envia href="https://wa.me/5517981199536?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div><div class="kx-b kx-q"><div><h2>Antes de vir</h2><div><details open><summary>Como eu faço um pedido?</summary><p>Escolha o que você quer aqui no site. O WhatsApp abre com a mensagem pronta e você só envia.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, junto com o que tem no dia.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp: a gente responde para o seu endereço.</p></details></div></div><div><h2>Horário</h2><table><tbody><tr><th scope="row">Segunda</th><td>8h às 18h</td></tr><tr><th scope="row">Terça</th><td>8h às 18h</td></tr><tr><th scope="row">Quarta</th><td>8h às 18h</td></tr><tr><th scope="row">Quinta</th><td>8h às 18h</td></tr><tr><th scope="row">Sexta</th><td>8h às 18h</td></tr><tr><th scope="row">Sábado</th><td>8h às 13h</td></tr><tr class=kx-f><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table></div></div></div><script>addEventListener("load",function(){var m=document.querySelector(".kx-m"),f=[].filter.call(document.querySelectorAll("a,div"),function(x){return getComputedStyle(x).position=="fixed"&&(/wa\.me/.test(x.href||"")||x.querySelector("a[href*='wa.me']"))});
+if(window.IntersectionObserver)new IntersectionObserver(function(e){f.forEach(function(x){x.style.visibility=e[0].isIntersecting?"hidden":""})}).observe(m)})</script><!--/kx--><section class="end"><div class="w"><h2>Onde estamos</h2>
+<p>Av. Nametallah Youssef Tarraf, 4285<br>Parque Residencial Universo, São José do Rio Preto - SP, 15041-603</p>
+<a class="btn" href="WA0">Pedir pelo WhatsApp</a> <a class="btn o" style="margin-top:12px" href="https://www.instagram.com/mandalla_flores">@mandalla_flores</a></div></section>
+<footer>Mandalla Flores Rio Preto</footer>
+<a class="btn fix" id="fix" href="WA0">Pedir pelo WhatsApp</a>
+<script>
+const N='5517981199536',wa=t=>'https://wa.me/'+N+'?text='+encodeURIComponent(t);
+const I=[['Rosas na caneca','rosas-perto.jpg'],['Flores na caneca','caneca.jpg'],['Cesta com emoji','cesta-emoji.jpg'],['Caixa de guloseimas','caixa-guloseimas.jpg'],['Envelope com ursinho','envelope-ursinho.jpg'],['Rosa com cartão','rosa-cartao.jpg'],['Mimo embalado','mimo.jpg'],['Cesta com pelúcia','cesta-azul.jpg']];
+document.querySelectorAll('a[href=WA0]').forEach(a=>a.href=wa('Oi! Vim pelo site e quero fazer um pedido.'));
+document.getElementById('grid').innerHTML=I.map((x,i)=>`<article class="card" id="c${i}"><img src="img/${x[1]}" alt="${x[0]}" loading="lazy"><div><h3>${x[0]}</h3><a class="btn" href="${wa('Oi! Quero pedir: '+x[0]+'.')}">Pedir</a></div></article>`).join('');
+const NS='http://www.w3.org/2000/svg',M=document.getElementById('mandala');let h='';
+I.forEach((x,i)=>{const a=i*45;h+=`<g transform="rotate(${a})"><ellipse class="pet" data-i="${i}" cx="0" cy="-98" rx="36" ry="62" tabindex="0" role="button" aria-label="${x[0]}"/></g>`;
+const r=a*Math.PI/180,tx=Math.sin(r)*112,ty=-Math.cos(r)*112+4;h+=`<text x="${tx}" y="${ty}">${['Rosas','Caneca','Emoji','Doces','Ursinho','Cartão','Mimo','Pelúcia'][i]}</text>`});
+h=h.replace(/(<g transform[^>]*><ellipse[^>]*\/><\/g>)(<text)/g,'$1$2');
+h+='<circle r="42" fill="#2b0b1c"/><text class="ct" y="5">Mandalla</text>';
+M.innerHTML=h;
+document.getElementById('bgp').innerHTML=I.map((_,i)=>`<ellipse cx="0" cy="-50" rx="18" ry="34" transform="rotate(${i*45})"/>`).join('');
+function pick(i){document.querySelectorAll('.pet').forEach(p=>p.classList.toggle('on',p.dataset.i==i));document.querySelectorAll('.card').forEach((c,k)=>c.classList.toggle('on',k==i));
+document.getElementById('qual').textContent=(+i+1)+'. '+I[i][0];document.getElementById('c'+i).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})}
+M.querySelectorAll('.pet').forEach(p=>{p.onclick=()=>pick(p.dataset.i);p.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();pick(p.dataset.i)}}});
+const f=document.getElementById('fix');addEventListener('scroll',()=>f.classList.toggle('v',scrollY>500),{passive:true});
+</script><script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
